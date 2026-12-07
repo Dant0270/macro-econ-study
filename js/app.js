@@ -7,6 +7,18 @@ import { CALCULATORS } from './calculators.js';
 
 const STORAGE_KEY = 'macro_econ_uet_v1';
 
+const QUIZ_CHAPTERS = {
+  1: 'Khái quát về kinh tế vĩ mô',
+  2: 'Đo lường các biến số vĩ mô',
+  3: 'Tăng trưởng kinh tế',
+  4: 'Tiết kiệm và đầu tư',
+  5: 'Hệ thống tiền tệ',
+  6: 'Kinh tế vĩ mô trong nền kinh tế mở',
+  7: 'Mô hình giao điểm Keynes',
+  8: 'Mô hình Tổng cầu và Tổng cung',
+  9: 'Phối hợp chính sách tài khóa và chính sách tiền tệ',
+};
+
 const defaultState = {
   tab: 'overview',
   theme: 'light',
@@ -17,7 +29,7 @@ const defaultState = {
   calcFilter: 'Tất cả',
   modelFilter: 'Tất cả',
   quizPracticeIndex: 0,
-  quizPracticeTopic: 'Tất cả',
+  quizPracticeChapter: 'Tất cả',
   quizPracticeAnswers: {},
   activeCalcTool: CALCULATORS[0].id,
   labModel: 'money',
@@ -89,12 +101,14 @@ function updateSidebarProgress() {
   const pillF = document.getElementById('pillFormulas');
   const pillC = document.getElementById('pillCalc');
   const pillM = document.getElementById('pillModel');
+  const pillQuiz = document.getElementById('pillQuiz');
   const bar = document.getElementById('overallBar');
   const pctEl = document.getElementById('overallPct');
 
   if (pillF) pillF.textContent = `${fDone}/${FORMULA_GROUPS.length}`;
   if (pillC) pillC.textContent = `${cDone}/${CALC_EXERCISES.length}`;
   if (pillM) pillM.textContent = `${mDone}/${MODEL_EXERCISES.length}`;
+  if (pillQuiz) pillQuiz.textContent = `${MCQ_BANK.length} câu`;
   if (bar) bar.style.width = `${pct}%`;
   if (pctEl) pctEl.textContent = `${pct}%`;
 }
@@ -1011,10 +1025,10 @@ function wireModelCardEvents(root, list, prefix = 'study') {
 
 /* ==================== MCQ PRACTICE ==================== */
 function renderQuizPractice(root) {
-  const topics = ['Tất cả', ...new Set(MCQ_BANK.map((q) => q.topic))];
-  const questions = state.quizPracticeTopic === 'Tất cả'
+  const chapters = [...new Set(MCQ_BANK.map((q) => q.chapter))].sort((a, b) => a - b);
+  const questions = state.quizPracticeChapter === 'Tất cả'
     ? MCQ_BANK
-    : MCQ_BANK.filter((q) => q.topic === state.quizPracticeTopic);
+    : MCQ_BANK.filter((q) => q.chapter === Number(state.quizPracticeChapter));
   if (!questions.length) return;
   state.quizPracticeIndex = Math.min(Math.max(0, state.quizPracticeIndex), questions.length - 1);
   const q = questions[state.quizPracticeIndex];
@@ -1026,19 +1040,21 @@ function renderQuizPractice(root) {
     <div class="page-header">
       <div>
         <h1 class="page-title">Ôn tập trắc nghiệm</h1>
-        <p class="page-desc">Luyện từng câu theo chủ đề. Chọn đáp án để xem kết quả, giải thích và trang bài giảng tham khảo.</p>
+        <p class="page-desc">Luyện từng câu theo chương trong bài giảng. Chọn đáp án để xem kết quả, giải thích và trang slide tham khảo.</p>
       </div>
       <span class="tag tag-blue">${completed}/${questions.length} câu đã thử</span>
     </div>
     <div class="quiz-practice-toolbar">
-      <label for="quizTopicSelect"><strong>Chủ đề</strong></label>
-      <select id="quizTopicSelect">
-        ${topics.map((topic) => `<option value="${topic}" ${topic === state.quizPracticeTopic ? 'selected' : ''}>${topic}</option>`).join('')}
+      <label for="quizChapterSelect"><strong>Chương</strong></label>
+      <select id="quizChapterSelect">
+        <option value="Tất cả" ${state.quizPracticeChapter === 'Tất cả' ? 'selected' : ''}>Tất cả các chương</option>
+        ${chapters.map((chapter) => `<option value="${chapter}" ${String(chapter) === String(state.quizPracticeChapter) ? 'selected' : ''}>Chương ${chapter} — ${QUIZ_CHAPTERS[chapter]}</option>`).join('')}
       </select>
       <span class="quiz-practice-count">Câu ${state.quizPracticeIndex + 1} / ${questions.length}</span>
     </div>
     <div class="mcq-card quiz-practice-card">
-      <div class="quiz-topic-label">${q.topic}</div>
+      <div class="quiz-topic-label">Chương ${q.chapter} · ${QUIZ_CHAPTERS[q.chapter]}</div>
+      <span class="tag tag-blue">${q.topic}</span>
       <h2 class="quiz-question">${q.question}</h2>
       <div class="mcq-options">
         ${q.options.map((opt, oi) => {
@@ -1068,8 +1084,8 @@ function renderQuizPractice(root) {
     </div>
   `;
 
-  document.getElementById('quizTopicSelect')?.addEventListener('change', (event) => {
-    state.quizPracticeTopic = event.target.value;
+  document.getElementById('quizChapterSelect')?.addEventListener('change', (event) => {
+    state.quizPracticeChapter = event.target.value;
     state.quizPracticeIndex = 0;
     saveState();
     renderQuizPractice(root);
