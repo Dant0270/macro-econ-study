@@ -16,6 +16,9 @@ const defaultState = {
   reviewedModels: [],
   calcFilter: 'Tất cả',
   modelFilter: 'Tất cả',
+  quizPracticeIndex: 0,
+  quizPracticeTopic: 'Tất cả',
+  quizPracticeAnswers: {},
   activeCalcTool: CALCULATORS[0].id,
   labModel: 'money',
   labState: {
@@ -168,6 +171,9 @@ function render() {
       break;
     case 'model-exercises':
       renderModelExercises(root);
+      break;
+    case 'quiz-practice':
+      renderQuizPractice(root);
       break;
     case 'mock-exam':
       renderMockExam(root);
@@ -843,7 +849,27 @@ function renderModelsLab(root) {
       if (id === 'kTax') state.labState.keynes.t = val;
       if (id === 'kMpm') state.labState.keynes.mpm = val;
       saveState();
-      renderModelsLab(root);
+
+      // Keep this range input in the DOM while dragging; rebuilding the panel here
+      // cancels the browser's pointer capture and makes the slider jump.
+      const k = state.labState.keynes;
+      const slope1 = Math.min(0.85, Math.max(0.25, k.mpc * (1 - k.t) - k.mpm));
+      const graph = root.querySelector('.model-workspace .svg-stage');
+      if (graph) graph.innerHTML = renderMacroGraph({ type: 'keynes', a0: 22, slope: 0.55, a1: 22 + k.dA, slope1 });
+
+      const valueLabel = el.closest('.slider-group')?.querySelector('label span:last-child');
+      if (valueLabel) valueLabel.textContent = id === 'kDa' ? `${val >= 0 ? '+' : ''}${val}` : val.toFixed(2);
+
+      const mult = 1 / (1 - slope1);
+      const analysis = root.querySelector('.controls-panel .chain-box');
+      if (analysis) {
+        analysis.innerHTML = `
+          <strong>Phân tích Giao điểm Keynes (AE – 45°):</strong><br>
+          • Độ dốc đường AE₁: <code>MPC(1−t) − MPM = ${slope1.toFixed(3)}</code>.<br>
+          • Số nhân chi tiêu mới: <code>m" = ${mult.toFixed(2)}</code>.<br>
+          • Quy tắc nhớ nhanh trong tài liệu: <em>"Tăng thì lên trên, giảm thì xuống dưới"</em>.
+        `;
+      }
     });
   });
 }
@@ -980,6 +1006,99 @@ function wireModelCardEvents(root, list, prefix = 'study') {
       renderModelExercises(root);
       typesetMath(root);
     });
+  });
+}
+
+/* ==================== MCQ PRACTICE ==================== */
+function renderQuizPractice(root) {
+  const topics = ['Tất cả', ...new Set(MCQ_BANK.map((q) => q.topic))];
+  const questions = state.quizPracticeTopic === 'Tất cả'
+    ? MCQ_BANK
+    : MCQ_BANK.filter((q) => q.topic === state.quizPracticeTopic);
+  if (!questions.length) return;
+  state.quizPracticeIndex = Math.min(Math.max(0, state.quizPracticeIndex), questions.length - 1);
+  const q = questions[state.quizPracticeIndex];
+  const chosen = state.quizPracticeAnswers[q.id];
+  const answered = Number.isInteger(chosen);
+  const completed = questions.filter((item) => Number.isInteger(state.quizPracticeAnswers[item.id])).length;
+
+  root.innerHTML = `
+    <div class="page-header">
+      <div>
+        <h1 class="page-title">Ôn tập trắc nghiệm</h1>
+        <p class="page-desc">Luyện từng câu theo chủ đề. Chọn đáp án để xem kết quả, giải thích và trang bài giảng tham khảo.</p>
+      </div>
+      <span class="tag tag-blue">${completed}/${questions.length} câu đã thử</span>
+    </div>
+    <div class="quiz-practice-toolbar">
+      <label for="quizTopicSelect"><strong>Chủ đề</strong></label>
+      <select id="quizTopicSelect">
+        ${topics.map((topic) => `<option value="${topic}" ${topic === state.quizPracticeTopic ? 'selected' : ''}>${topic}</option>`).join('')}
+      </select>
+      <span class="quiz-practice-count">Câu ${state.quizPracticeIndex + 1} / ${questions.length}</span>
+    </div>
+    <div class="mcq-card quiz-practice-card">
+      <div class="quiz-topic-label">${q.topic}</div>
+      <h2 class="quiz-question">${q.question}</h2>
+      <div class="mcq-options">
+        ${q.options.map((opt, oi) => {
+          let cls = 'mcq-opt';
+          if (!answered && chosen === oi) cls += ' selected';
+          if (answered && oi === q.correct) cls += ' correct';
+          else if (answered && chosen === oi) cls += ' wrong';
+          return `<button class="${cls}" data-practice-opt="${oi}" ${answered ? 'disabled' : ''}>
+            <strong>${String.fromCharCode(65 + oi)}.</strong> ${opt}
+          </button>`;
+        }).join('')}
+      </div>
+      ${answered ? `
+        <div class="quiz-feedback ${chosen === q.correct ? 'quiz-feedback-correct' : 'quiz-feedback-wrong'}">
+          <strong>${chosen === q.correct ? 'Chính xác!' : 'Chưa đúng.'}</strong>
+          <span>Đáp án đúng: ${String.fromCharCode(65 + q.correct)}.</span>
+        </div>
+        <div class="quiz-explanation"><strong>Giải thích:</strong> ${q.explain}</div>
+        <div class="quiz-source"><strong>Nguồn:</strong> ${q.source}</div>
+        <button class="btn-ghost btn-sm" id="retryPracticeQuestion">↺ Thử lại câu này</button>
+      ` : '<p class="quiz-hint">Hãy tự chọn đáp án trước khi xem phần giải thích.</p>'}
+    </div>
+    <div class="quiz-practice-nav">
+      <button class="btn-outline" id="quizPrev" ${state.quizPracticeIndex === 0 ? 'disabled' : ''}>← Câu trước</button>
+      <button class="btn-outline" id="quizRandom">Câu ngẫu nhiên</button>
+      <button class="btn-primary" id="quizNext" ${state.quizPracticeIndex >= questions.length - 1 ? 'disabled' : ''}>Câu tiếp →</button>
+    </div>
+  `;
+
+  document.getElementById('quizTopicSelect')?.addEventListener('change', (event) => {
+    state.quizPracticeTopic = event.target.value;
+    state.quizPracticeIndex = 0;
+    saveState();
+    renderQuizPractice(root);
+  });
+  root.querySelectorAll('[data-practice-opt]').forEach((button) => {
+    button.addEventListener('click', () => {
+      state.quizPracticeAnswers[q.id] = Number(button.dataset.practiceOpt);
+      saveState();
+      renderQuizPractice(root);
+    });
+  });
+  document.getElementById('retryPracticeQuestion')?.addEventListener('click', () => {
+    delete state.quizPracticeAnswers[q.id];
+    saveState();
+    renderQuizPractice(root);
+  });
+  document.getElementById('quizPrev')?.addEventListener('click', () => {
+    state.quizPracticeIndex--;
+    renderQuizPractice(root);
+  });
+  document.getElementById('quizNext')?.addEventListener('click', () => {
+    state.quizPracticeIndex++;
+    renderQuizPractice(root);
+  });
+  document.getElementById('quizRandom')?.addEventListener('click', () => {
+    if (questions.length < 2) return;
+    const candidates = questions.map((_, index) => index).filter((index) => index !== state.quizPracticeIndex);
+    state.quizPracticeIndex = candidates[Math.floor(Math.random() * candidates.length)];
+    renderQuizPractice(root);
   });
 }
 
