@@ -48,7 +48,7 @@ export const MCQ_BANK = [
     options: ['70', '170', '240', '410'],
     correct: 3,
     explain: 'Tổng đầu tư I = Đầu tư ròng + Khấu hao = 170 + 240 = 410.',
-    source: 'Bài giảng LMS, Chương 2, trang chiếu PDF 24 (khấu hao trong GDP); phép tính đầu tư ròng là nội dung ôn bổ sung.,
+    source: 'Bài giảng LMS, Chương 2, trang chiếu PDF 24 (khấu hao trong GDP); phép tính đầu tư ròng là nội dung ôn bổ sung.',
   },
   {
     id: 'q5',
@@ -57,7 +57,7 @@ export const MCQ_BANK = [
     options: ['NI = NNP + Te', 'NI = NNP − Te', 'NI = NNP − D', 'NI = NNP − Td + Tr'],
     correct: 1,
     explain: 'NI = NNP − Te = GNP − D − Te.',
-    source: 'Không tìm thấy nội dung NI/NNP trong bộ slide LMS được cung cấp; xem giải thích của câu hỏi làm ghi chú ôn bổ sung.,
+    source: 'Không tìm thấy nội dung NI/NNP trong bộ slide LMS được cung cấp; xem giải thích của câu hỏi làm ghi chú ôn bổ sung.',
   },
   {
     id: 'q6',
@@ -126,7 +126,7 @@ export const MCQ_BANK = [
     options: ['7 năm', '10 năm', '14 năm', '70 năm'],
     correct: 1,
     explain: 'Theo Quy luật 70: số năm tăng gấp đôi = 70 / g = 70 / 7 = 10 năm.',
-    source: 'Bài giảng LMS, Chương 3, trang chiếu PDF 12 (tốc độ tăng trưởng); Quy luật 70 là công thức ôn bổ sung.,
+    source: 'Bài giảng LMS, Chương 3, trang chiếu PDF 12 (tốc độ tăng trưởng); Quy luật 70 là công thức ôn bổ sung.',
   },
   {
     id: 'q12',
