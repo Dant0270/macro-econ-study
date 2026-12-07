@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ôn tập Kinh tế Vĩ mô — UET Exam Prep</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Sidebar Navigation -->
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">
+        <div class="brand-badge">VM</div>
+        <div>
+          <div class="brand-title">Kinh tế Vĩ mô</div>
+          <div class="brand-sub">Ôn thi kết thúc học phần</div>
+        </div>
+      </div>
+
+      <nav class="nav-menu" id="navMenu">
+        <button class="nav-item active" data-tab="overview">
+          <span class="nav-icon">📊</span>
+          <span>Tổng quan &amp; Lộ trình</span>
+        </button>
+        <button class="nav-item" data-tab="formulas">
+          <span class="nav-icon">📐</span>
+          <span>12 Nhóm Công thức</span>
+          <span class="nav-pill" id="pillFormulas">0/12</span>
+        </button>
+        <button class="nav-item" data-tab="calc-exercises">
+          <span class="nav-icon">🧮</span>
+          <span>14 Bài tập Tính toán</span>
+          <span class="nav-pill" id="pillCalc">0/14</span>
+        </button>
+        <button class="nav-item" data-tab="calculators">
+          <span class="nav-icon">⚡</span>
+          <span>Máy tính Nhanh</span>
+        </button>
+        <button class="nav-item" data-tab="models-lab">
+          <span class="nav-icon">📈</span>
+          <span>Phòng thí nghiệm Mô hình</span>
+        </button>
+        <button class="nav-item" data-tab="model-exercises">
+          <span class="nav-icon">✍️</span>
+          <span>16 Bài tập Mô hình</span>
+          <span class="nav-pill" id="pillModel">0/16</span>
+        </button>
+        <button class="nav-item" data-tab="mock-exam">
+          <span class="nav-icon">⏱️</span>
+          <span>Thi thử 90 phút</span>
+        </button>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="progress-card">
+          <div class="progress-header">
+            <span>Tiến độ ôn tập</span>
+            <strong id="overallPct">0%</strong>
+          </div>
+          <div class="progress-bar">
+            <div class="progress-fill" id="overallBar" style="width: 0%"></div>
+          </div>
+          <p class="progress-note">Đề thi: 90 phút · Không tài liệu</p>
+        </div>
+        <button class="btn-ghost btn-sm" id="resetProgressBtn" title="Đặt lại tiến độ lưu trong trình duyệt">
+          ↺ Đặt lại tiến độ
+        </button>
+      </div>
+    </aside>
+
+    <!-- Main Content -->
+    <div class="main-area">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Mở menu">☰</button>
+          <div class="search-wrap">
+            <span class="search-icon">🔍</span>
+            <input type="search" id="globalSearch" placeholder="Tìm công thức, bài tập (VD: CPI, số nhân tiền, vốn vay, AD-AS)..." />
+          </div>
+        </div>
+        <div class="topbar-actions">
+          <button class="btn-outline btn-sm" id="flashcardToggleQuick" title="Mở chế độ học thuộc công thức">
+            🧠 Học thuộc nhanh
+          </button>
+          <button class="btn-outline btn-sm" id="themeToggle" title="Chuyển giao diện Sáng/Tối">
+            🌙 Giao diện tối
+          </button>
+        </div>
+      </header>
+
+      <div id="searchResultsBanner" class="search-results-panel hidden"></div>
+
+      <main class="content" id="mainContent">
+        <!-- Views rendered dynamically by js/app.js -->
+      </main>
+    </div>
+  </div>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
+
