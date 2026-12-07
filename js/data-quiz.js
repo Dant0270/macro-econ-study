@@ -11,6 +11,7 @@ export const MCQ_BANK = [
     ],
     correct: 1,
     explain: 'Theo phương pháp chi tiêu: GDP = C + I + G + X − IM.',
+    source: 'Bài giảng Kinh tế vĩ mô LMS — Chương 2, trang chiếu PDF 20',
   },
   {
     id: 'q2',
@@ -24,6 +25,7 @@ export const MCQ_BANK = [
     ],
     correct: 1,
     explain: 'Te là thuế gián thu (khi có trợ cấp thì Te = Thuế gián thu − Trợ cấp), D là khấu hao.',
+    source: 'Bài giảng Kinh tế vĩ mô LMS — Chương 2, trang chiếu PDF 24',
   },
   {
     id: 'q3',
@@ -37,6 +39,7 @@ export const MCQ_BANK = [
     ],
     correct: 2,
     explain: 'GNP = GDP + NFA, trong đó NFA là thu nhập nhân tố ròng từ nước ngoài.',
+    source: 'Bài giảng Kinh tế vĩ mô LMS — Chương 2, trang chiếu PDF 3–4',
   },
   {
     id: 'q4',
@@ -45,6 +48,7 @@ export const MCQ_BANK = [
     options: ['70', '170', '240', '410'],
     correct: 3,
     explain: 'Tổng đầu tư I = Đầu tư ròng + Khấu hao = 170 + 240 = 410.',
+    source: 'Bài giảng Kinh tế vĩ mô LMS — Chương 2, trang chiếu PDF 24',
   },
   {
     id: 'q5',
@@ -53,6 +57,7 @@ export const MCQ_BANK = [
     options: ['NI = NNP + Te', 'NI = NNP − Te', 'NI = NNP − D', 'NI = NNP − Td + Tr'],
     correct: 1,
     explain: 'NI = NNP − Te = GNP − D − Te.',
+    source: 'Bài giảng Kinh tế vĩ mô LMS — Chương 2, trang chiếu PDF 24',
   },
   {
     id: 'q6',
@@ -66,6 +71,7 @@ export const MCQ_BANK = [
     ],
     correct: 2,
     explain: 'Tại năm cơ sở, giá hiện hành Pt chính là giá cơ sở Po nên GDPn = GDPr và DGDP = (GDPn/GDPr)*100 = 100.',
+    source: 'Bài giảng Kinh tế vĩ mô LMS — Chương 2, trang chiếu PDF 33–34 và 51',
   },
   {
     id: 'q7',
@@ -74,6 +80,7 @@ export const MCQ_BANK = [
     options: ['89,68', '111,51', '11,51', '100,00'],
     correct: 1,
     explain: 'DGDP = (3100 / 2780) × 100 ≈ 111,51.',
+    source: 'Bài giảng Kinh tế vĩ mô LMS — Chương 2, trang chiếu PDF 51',
   },
   {
     id: 'q8',
@@ -87,6 +94,7 @@ export const MCQ_BANK = [
     ],
     correct: 1,
     explain: 'Chi phí giỏ hàng năm hiện hành (t) trong CPI là ∑ Pt * Qo (giỏ hàng hóa cố định năm cơ sở Qo).',
+    source: 'Bài giảng Kinh tế vĩ mô LMS — Chương 2, trang chiếu PDF 38–40',
   },
   {
     id: 'q9',
@@ -95,6 +103,7 @@ export const MCQ_BANK = [
     options: ['11%', '10%', '9,09%', '21%'],
     correct: 1,
     explain: 'Lạm phát = (121 − 110) / 110 × 100% = 11 / 110 × 100% = 10%.',
+    source: 'Bài giảng Kinh tế vĩ mô LMS — Chương 2, trang chiếu PDF 40–44',
   },
   {
     id: 'q10',
@@ -108,6 +117,7 @@ export const MCQ_BANK = [
     ],
     correct: 2,
     explain: 'Tỷ lệ thất nghiệp = Số người thất nghiệp / Lực lượng lao động.',
+    source: 'Bài giảng Kinh tế vĩ mô LMS — Chương 2, trang chiếu PDF 77–80',
   },
   {
     id: 'q11',
@@ -116,6 +126,7 @@ export const MCQ_BANK = [
     options: ['7 năm', '10 năm', '14 năm', '70 năm'],
     correct: 1,
     explain: 'Theo Quy luật 70: số năm tăng gấp đôi = 70 / g = 70 / 7 = 10 năm.',
+    source: 'Bài giảng Kinh tế vĩ mô LMS — Chương 3, trang chiếu PDF 12',
   },
   {
     id: 'q12',
@@ -124,6 +135,7 @@ export const MCQ_BANK = [
     options: ['GDP danh nghĩa', 'GDP thực tế', 'Chỉ số CPI', 'Chỉ số điều chỉnh GDP'],
     correct: 1,
     explain: 'Tăng trưởng kinh tế phản ánh sự gia tăng sản lượng thực tế, phải dùng GDPr (loại bỏ yếu tố lạm phát).',
+    source: 'Bài giảng Kinh tế vĩ mô LMS — Chương 1, trang chiếu PDF 27; Chương 3, trang chiếu PDF 12',
   },
   {
     id: 'q13',
@@ -132,6 +144,7 @@ export const MCQ_BANK = [
     options: ['2.000', '2.500', '3.000', '3.500'],
     correct: 2,
     explain: 'Thâm hụt 500 ⇒ T − G = −500 ⇒ T = 2.000. STN = Y − T − C = 12.000 − 2.000 − 7.000 = 3.000.',
+    source: 'Bài giảng Kinh tế vĩ mô LMS — Chương 4, trang chiếu PDF 18–20',
   },
   {
     id: 'q14',
@@ -145,6 +158,7 @@ export const MCQ_BANK = [
     ],
     correct: 2,
     explain: 'SCP giảm 300, STN tăng 75 ⇒ SQG = STN + SCP giảm 225 tỷ (tương ứng mức tiêu dùng tăng thêm 225 tỷ).',
+    source: 'Bài giảng Kinh tế vĩ mô LMS — Chương 4, trang chiếu PDF 20',
   },
   {
     id: 'q15',
@@ -158,6 +172,7 @@ export const MCQ_BANK = [
     ],
     correct: 1,
     explain: 'Số nhân tiền mM = (cr + 1) / (cr + rr), và MS = mM × MB.',
+    source: 'Bài giảng Kinh tế vĩ mô LMS — Chương 5, trang chiếu PDF 27',
   },
   {
     id: 'q16',
@@ -166,6 +181,7 @@ export const MCQ_BANK = [
     options: ['10', '1,29', '0,775', '3,1'],
     correct: 1,
     explain: 'mM = (3 + 1) / (3 + 0,1) = 4 / 3,1 ≈ 1,2903.',
+    source: 'Bài giảng Kinh tế vĩ mô LMS — Chương 5, trang chiếu PDF 27',
   },
   {
     id: 'q17',
@@ -179,6 +195,7 @@ export const MCQ_BANK = [
     ],
     correct: 1,
     explain: 'Mua trái phiếu chính phủ → trả tiền cho dân/NHTM → MS tăng → MS sang phải → lãi suất giảm.',
+    source: 'Bài giảng Kinh tế vĩ mô LMS — Chương 5, trang chiếu PDF 16 và 42',
   },
   {
     id: 'q18',
@@ -192,6 +209,7 @@ export const MCQ_BANK = [
     ],
     correct: 2,
     explain: 'Bán trái phiếu chính phủ → thu tiền về → MS giảm → MS dịch sang trái.',
+    source: 'Bài giảng Kinh tế vĩ mô LMS — Chương 5, trang chiếu PDF 16–17 và 42',
   },
   {
     id: 'q19',
@@ -200,6 +218,7 @@ export const MCQ_BANK = [
     options: ['5%', '7,5%', '10%', '12%'],
     correct: 0,
     explain: '0,25(2000) − 20i = 400 ⇒ 500 − 20i = 400 ⇒ 20i = 100 ⇒ i = 5%.',
+    source: 'Bài giảng Kinh tế vĩ mô LMS — Chương 5, trang chiếu PDF 37–41',
   },
   {
     id: 'q20',
@@ -213,6 +232,7 @@ export const MCQ_BANK = [
     ],
     correct: 1,
     explain: 'P giảm → nhu cầu giữ tiền giao dịch giảm → MD giảm → MD dịch sang trái → lãi suất giảm.',
+    source: 'Bài giảng Kinh tế vĩ mô LMS — Chương 5, trang chiếu PDF 35–37',
   },
   {
     id: 'q21',
@@ -226,6 +246,7 @@ export const MCQ_BANK = [
     ],
     correct: 1,
     explain: 'Yd = 0,8Y ⇒ C = 200 + 0,8(0,8Y) = 200 + 0,64Y ⇒ AE = 200 + 500 + 400 + 0,64Y = 1100 + 0,64Y.',
+    source: 'Bài giảng Kinh tế vĩ mô LMS — Chương 7, trang chiếu PDF 37',
   },
   {
     id: 'q22',
@@ -234,6 +255,7 @@ export const MCQ_BANK = [
     options: ['2', '2,5', '4', '1,5'],
     correct: 0,
     explain: 'm" = 1 / [1 − 0,75(1 − 0,2) + 0,1] = 1 / [1 − 0,6 + 0,1] = 1 / 0,5 = 2.',
+    source: 'Bài giảng Kinh tế vĩ mô LMS — Chương 7, trang chiếu PDF 41',
   },
   {
     id: 'q23',
@@ -247,6 +269,7 @@ export const MCQ_BANK = [
     ],
     correct: 0,
     explain: 'G tăng làm chi tiêu tự định tăng → đường AE dịch chuyển lên trên ("tăng thì lên trên, giảm thì xuống dưới") → Yo tăng.',
+    source: 'Bài giảng Kinh tế vĩ mô LMS — Chương 7, trang chiếu PDF 29–32',
   },
   {
     id: 'q24',
@@ -260,6 +283,7 @@ export const MCQ_BANK = [
     ],
     correct: 1,
     explain: 'Theo mục III.2: AS dịch chuyển cùng chiều theo L, H, K, N, A; AD dịch chuyển theo C, I, G, X (cùng chiều) và IM (ngược chiều).',
+    source: 'Bài giảng Kinh tế vĩ mô LMS — Chương 8, trang chiếu PDF 21–22',
   },
   {
     id: 'q25',
@@ -273,6 +297,7 @@ export const MCQ_BANK = [
     ],
     correct: 1,
     explain: 'AD = C + I + G + X − IM nên C, I, G, X cùng chiều, IM ngược chiều (IM tăng → AD dịch sang trái).',
+    source: 'Bài giảng Kinh tế vĩ mô LMS — Chương 8, trang chiếu PDF 10',
   },
   {
     id: 'q26',
@@ -286,6 +311,7 @@ export const MCQ_BANK = [
     ],
     correct: 1,
     explain: 'Chi phí đầu vào tăng → AS ngắn hạn dịch trái → Y giảm (thất nghiệp tăng) và P tăng (lạm phát chi phí đẩy).',
+    source: 'Bài giảng Kinh tế vĩ mô LMS — Chương 8, trang chiếu PDF 46',
   },
   {
     id: 'q27',
@@ -299,6 +325,7 @@ export const MCQ_BANK = [
     ],
     correct: 1,
     explain: 'Tiết kiệm tăng → Cung vốn (Svốn) dịch sang phải → lãi suất thực giảm, lượng vốn vay/đầu tư cân bằng tăng.',
+    source: 'Bài giảng Kinh tế vĩ mô LMS — Chương 4, trang chiếu PDF 18–21',
   },
   {
     id: 'q28',
@@ -312,6 +339,7 @@ export const MCQ_BANK = [
     ],
     correct: 1,
     explain: 'Đầu tư doanh nghiệp làm dịch chuyển Cầu vốn (Dvốn) sang phải → lãi suất cân bằng tăng và lượng vốn vay tăng.',
+    source: 'Bài giảng Kinh tế vĩ mô LMS — Chương 4, trang chiếu PDF 24–25',
   },
   {
     id: 'q29',
@@ -325,6 +353,7 @@ export const MCQ_BANK = [
     ],
     correct: 1,
     explain: 'Tỷ giá hối đoái thực: ξ = E × P*/P.',
+    source: 'Bài giảng Kinh tế vĩ mô LMS — Chương 6, trang chiếu PDF 37–39',
   },
   {
     id: 'q30',
@@ -338,6 +367,7 @@ export const MCQ_BANK = [
     ],
     correct: 0,
     explain: 'D = Do × (1/rr) = 1000 × 10 = 10.000 tỷ; L = Do × (1 − rr)/rr = 1000 × 9 = 9.000 tỷ.',
+    source: 'Bài giảng Kinh tế vĩ mô LMS — Chương 5, trang chiếu PDF 27–31',
   },
 ];
 
