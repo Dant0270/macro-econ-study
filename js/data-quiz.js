@@ -1,6 +1,7 @@
 export const MCQ_BANK = [
   {
     id: 'q1',
+    chapter: 2,
     topic: 'GDP',
     question: 'Theo phương pháp chi tiêu (luồng sản phẩm), công thức tính GDP nào sau đây đúng?',
     options: [
@@ -15,6 +16,7 @@ export const MCQ_BANK = [
   },
   {
     id: 'q2',
+    chapter: 2,
     topic: 'GDP',
     question: 'Trong phương pháp thu nhập tính GDP = w + r + i + π + Te + D, ký hiệu Te và D lần lượt là:',
     options: [
@@ -29,6 +31,7 @@ export const MCQ_BANK = [
   },
   {
     id: 'q3',
+    chapter: 2,
     topic: 'Tài khoản quốc gia',
     question: 'Mối quan hệ giữa Tổng sản phẩm quốc dân (GNP) và Tổng sản phẩm quốc nội (GDP) là:',
     options: [
@@ -43,6 +46,7 @@ export const MCQ_BANK = [
   },
   {
     id: 'q4',
+    chapter: 2,
     topic: 'Tài khoản quốc gia',
     question: 'Nếu Đầu tư ròng = 170 và Khấu hao = 240, thì Tổng đầu tư (I) dùng trong công thức chi tiêu là:',
     options: ['70', '170', '240', '410'],
@@ -52,6 +56,7 @@ export const MCQ_BANK = [
   },
   {
     id: 'q5',
+    chapter: 2,
     topic: 'Tài khoản quốc gia',
     question: 'Thu nhập quốc dân (NI) được tính từ Sản phẩm quốc dân ròng (NNP) bằng công thức:',
     options: ['NI = NNP + Te', 'NI = NNP − Te', 'NI = NNP − D', 'NI = NNP − Td + Tr'],
@@ -61,6 +66,7 @@ export const MCQ_BANK = [
   },
   {
     id: 'q6',
+    chapter: 2,
     topic: 'GDP danh nghĩa & thực',
     question: 'Tại năm cơ sở (năm gốc), mối quan hệ giữa GDP danh nghĩa (GDPn) và GDP thực (GDPr) là:',
     options: [
@@ -75,6 +81,7 @@ export const MCQ_BANK = [
   },
   {
     id: 'q7',
+    chapter: 2,
     topic: 'GDP danh nghĩa & thực',
     question: 'Một quốc gia có GDPn = 3.100 và GDPr = 2.780. Chỉ số giá điều chỉnh theo GDP (DGDP) xấp xỉ:',
     options: ['89,68', '111,51', '11,51', '100,00'],
@@ -84,6 +91,7 @@ export const MCQ_BANK = [
   },
   {
     id: 'q8',
+    chapter: 2,
     topic: 'CPI & Lạm phát',
     question: 'Khi tính chỉ số giá tiêu dùng CPI theo giỏ hàng hóa cố định, lượng hàng hóa sử dụng để tính chi phí giỏ hàng năm hiện hành t là:',
     options: [
@@ -98,6 +106,7 @@ export const MCQ_BANK = [
   },
   {
     id: 'q9',
+    chapter: 2,
     topic: 'CPI & Lạm phát',
     question: 'Nếu CPI năm 2020 là 110 và CPI năm 2021 là 121, tỷ lệ lạm phát năm 2021 là:',
     options: ['11%', '10%', '9,09%', '21%'],
@@ -107,6 +116,7 @@ export const MCQ_BANK = [
   },
   {
     id: 'q10',
+    chapter: 2,
     topic: 'Thất nghiệp',
     question: 'Công thức tính Tỷ lệ thất nghiệp đúng là:',
     options: [
@@ -121,6 +131,7 @@ export const MCQ_BANK = [
   },
   {
     id: 'q11',
+    chapter: 3,
     topic: 'Tăng trưởng & Quy luật 70',
     question: 'Theo Quy luật 70, nếu thu nhập bình quân của một quốc gia tăng đều đặn 7%/năm thì sau bao nhiêu năm mức thu nhập này sẽ tăng gấp đôi?',
     options: ['7 năm', '10 năm', '14 năm', '70 năm'],
@@ -130,6 +141,7 @@ export const MCQ_BANK = [
   },
   {
     id: 'q12',
+    chapter: 3,
     topic: 'Tăng trưởng & Quy luật 70',
     question: 'Để tính tốc độ tăng trưởng kinh tế năm t, chỉ tiêu nào sau đây được dùng trong công thức g = (GDPt − GDPt-1)/GDPt-1 × 100%?',
     options: ['GDP danh nghĩa', 'GDP thực tế', 'Chỉ số CPI', 'Chỉ số điều chỉnh GDP'],
@@ -139,6 +151,7 @@ export const MCQ_BANK = [
   },
   {
     id: 'q13',
+    chapter: 4,
     topic: 'Tiết kiệm & Đầu tư',
     question: 'Trong nền kinh tế đóng, nếu Y = 12.000, C = 7.000, G = 2.500 và ngân sách thâm hụt 500 thì Tiết kiệm tư nhân (STN) bằng:',
     options: ['2.000', '2.500', '3.000', '3.500'],
@@ -148,6 +161,7 @@ export const MCQ_BANK = [
   },
   {
     id: 'q14',
+    chapter: 4,
     topic: 'Tiết kiệm & Đầu tư',
     question: 'Trong nền kinh tế đóng, nếu Chính phủ cắt giảm thuế 300 tỷ và người dân tiết kiệm 1/4 số tiền đó (chi tiêu 3/4 còn lại), thì Tiết kiệm quốc gia (SQG) sẽ:',
     options: [
@@ -162,6 +176,7 @@ export const MCQ_BANK = [
   },
   {
     id: 'q15',
+    chapter: 5,
     topic: 'Thị trường tiền tệ',
     question: 'Công thức tính số nhân tiền (mM) khi có tỷ lệ tiền mặt so với tiền gửi (cr) và tỷ lệ dự trữ (rr) là:',
     options: [
@@ -176,6 +191,7 @@ export const MCQ_BANK = [
   },
   {
     id: 'q16',
+    chapter: 5,
     topic: 'Thị trường tiền tệ',
     question: 'Nếu tỷ lệ dự trữ bắt buộc rr = 0,1 và tỷ lệ tiền mặt trên tiền gửi cr = 3, số nhân tiền mM xấp xỉ:',
     options: ['10', '1,29', '0,775', '3,1'],
@@ -185,6 +201,7 @@ export const MCQ_BANK = [
   },
   {
     id: 'q17',
+    chapter: 5,
     topic: 'Thị trường tiền tệ',
     question: 'Khi Ngân hàng Trung ương mua trái phiếu chính phủ từ thị trường mở (OMO), tác động đến thị trường tiền tệ là:',
     options: [
@@ -199,6 +216,7 @@ export const MCQ_BANK = [
   },
   {
     id: 'q18',
+    chapter: 5,
     topic: 'Thị trường tiền tệ',
     question: 'Chính sách nào sau đây làm đường Cung tiền (MS) dịch chuyển sang TRÁI?',
     options: [
@@ -213,6 +231,7 @@ export const MCQ_BANK = [
   },
   {
     id: 'q19',
+    chapter: 5,
     topic: 'Thị trường tiền tệ',
     question: 'Cho hàm cầu tiền thực tế MD = 0,25Y − 20i với Y = 2.000 và MS = 400. Lãi suất cân bằng i bằng:',
     options: ['5%', '7,5%', '10%', '12%'],
@@ -222,6 +241,7 @@ export const MCQ_BANK = [
   },
   {
     id: 'q20',
+    chapter: 5,
     topic: 'Thị trường tiền tệ',
     question: 'Khi mức giá chung P giảm (thu nhập và cung tiền không đổi), trên đồ thị thị trường tiền tệ:',
     options: [
@@ -236,6 +256,7 @@ export const MCQ_BANK = [
   },
   {
     id: 'q21',
+    chapter: 7,
     topic: 'Tổng chi tiêu & Số nhân',
     question: 'Nền kinh tế đóng có C = 200 + 0,8Yd; I = 500; G = 400; T = 0,2Y. Phương trình tổng chi tiêu AE là:',
     options: [
@@ -250,6 +271,7 @@ export const MCQ_BANK = [
   },
   {
     id: 'q22',
+    chapter: 7,
     topic: 'Tổng chi tiêu & Số nhân',
     question: 'Trong nền kinh tế mở có MPC = 0,75; t = 0,2; MPM = 0,1; MPI = 0. Số nhân chi tiêu m" bằng:',
     options: ['2', '2,5', '4', '1,5'],
@@ -259,6 +281,7 @@ export const MCQ_BANK = [
   },
   {
     id: 'q23',
+    chapter: 7,
     topic: 'Mô hình Keynes',
     question: 'Trong mô hình giao điểm Keynes (chi tiêu – thu nhập), khi chi tiêu chính phủ G tăng lên thì:',
     options: [
@@ -273,6 +296,7 @@ export const MCQ_BANK = [
   },
   {
     id: 'q24',
+    chapter: 8,
     topic: 'Mô hình AD–AS',
     question: 'Nhóm các yếu tố làm dịch chuyển đường Tổng cung (AS / LRAS) cùng chiều gồm:',
     options: [
@@ -287,6 +311,7 @@ export const MCQ_BANK = [
   },
   {
     id: 'q25',
+    chapter: 8,
     topic: 'Mô hình AD–AS',
     question: 'Nhập khẩu (IM) tăng lên làm đường Tổng cầu AD dịch chuyển theo hướng nào?',
     options: [
@@ -301,6 +326,7 @@ export const MCQ_BANK = [
   },
   {
     id: 'q26',
+    chapter: 8,
     topic: 'Mô hình AD–AS',
     question: 'Khi giá nguyên liệu đầu vào tăng mạnh trong ngắn hạn, nền kinh tế ban đầu đang ở mức toàn dụng nhân công sẽ rơi vào trạng thái:',
     options: [
@@ -315,6 +341,7 @@ export const MCQ_BANK = [
   },
   {
     id: 'q27',
+    chapter: 4,
     topic: 'Thị trường vốn vay',
     question: 'Khi tiền gửi tiết kiệm của dân cư tăng mạnh (các yếu tố khác không đổi), trên thị trường vốn vay sẽ xảy ra điều gì?',
     options: [
@@ -329,6 +356,7 @@ export const MCQ_BANK = [
   },
   {
     id: 'q28',
+    chapter: 4,
     topic: 'Thị trường vốn vay',
     question: 'Doanh nghiệp lạc quan vào triển vọng kinh tế và tăng tốc đầu tư tư nhân làm:',
     options: [
@@ -343,6 +371,7 @@ export const MCQ_BANK = [
   },
   {
     id: 'q29',
+    chapter: 6,
     topic: 'Tỷ giá hối đoái',
     question: 'Công thức tính Tỷ giá hối đoái thực (ξ) trong tài liệu ôn tập là:',
     options: [
@@ -357,6 +386,7 @@ export const MCQ_BANK = [
   },
   {
     id: 'q30',
+    chapter: 5,
     topic: 'Thị trường tiền tệ',
     question: 'Trong mô hình giản đơn (không giữ tiền mặt), lượng tiền gửi ban đầu D0 = 1.000 tỷ với tỷ lệ dự trữ bắt buộc rr = 10% (0,1). Tổng lượng tiền gửi (D) và tổng các khoản cho vay (L) tạo ra tối đa trong hệ thống ngân hàng là:',
     options: [
@@ -368,6 +398,186 @@ export const MCQ_BANK = [
     correct: 0,
     explain: 'D = Do × (1/rr) = 1000 × 10 = 10.000 tỷ; L = Do × (1 − rr)/rr = 1000 × 9 = 9.000 tỷ.',
     source: 'Bài giảng Kinh tế vĩ mô LMS — Chương 5, trang chiếu PDF 27–31',
+  },
+  {
+    id: 'q31',
+    chapter: 1,
+    topic: "Khái quát kinh tế vĩ mô",
+    question: "Theo bài giảng, chỉ tiêu nào phù hợp để đo tăng trưởng kinh tế sau khi loại ảnh hưởng của giá cả?",
+    options: ["GDP danh nghĩa","GDP thực tế","CPI","Tỷ lệ thất nghiệp"],
+    correct: 1,
+    explain: "Tăng trưởng phản ánh sản lượng thực, vì vậy dùng GDP thực tế để loại biến động do giá.",
+    source: "Bài giảng LMS — Chương 1, trang chiếu PDF 27",
+  },
+  {
+    id: 'q32',
+    chapter: 1,
+    topic: "Chu kỳ kinh doanh",
+    question: "Chu kỳ kinh doanh được mô tả đúng nhất là:",
+    options: ["GDP thực tế tăng đều qua từng năm","Biến động lặp lại nhưng không định kỳ của GDP thực tế","Mức giá chung thay đổi theo mùa","Tỷ giá hối đoái biến động hằng ngày"],
+    correct: 1,
+    explain: "Chu kỳ kinh doanh là những dao động lặp lại nhưng không theo lịch cố định của GDP thực tế.",
+    source: "Bài giảng LMS — Chương 1, trang chiếu PDF 34–35",
+  },
+  {
+    id: 'q33',
+    chapter: 2,
+    topic: "Đo lường GDP",
+    question: "Vì sao GDP chỉ tính hàng hóa và dịch vụ cuối cùng, thay vì cộng riêng giá trị từng đầu vào trung gian?",
+    options: ["Để loại hàng hóa nhập khẩu","Để tránh tính trùng giá trị sản xuất","Để đo mức giá chung","Để chỉ tính chi tiêu của hộ gia đình"],
+    correct: 1,
+    explain: "Giá hàng hóa cuối cùng đã bao gồm giá trị của đầu vào trung gian; cộng cả hai sẽ làm GDP bị tính trùng.",
+    source: "Bài giảng LMS — Chương 2, trang chiếu PDF 3 và 8–9",
+  },
+  {
+    id: 'q34',
+    chapter: 2,
+    topic: "CPI và chỉ số giảm phát GDP",
+    question: "Hàng tiêu dùng nhập khẩu được xử lý thế nào trong CPI và chỉ số giảm phát GDP?",
+    options: ["Có trong cả hai chỉ số","Có trong CPI nhưng không có trong chỉ số giảm phát GDP","Có trong chỉ số giảm phát GDP nhưng không có trong CPI","Không có trong cả hai chỉ số"],
+    correct: 1,
+    explain: "CPI theo dõi chi phí giỏ hàng người tiêu dùng nên bao gồm hàng nhập khẩu; chỉ số giảm phát GDP đo giá hàng hóa, dịch vụ được sản xuất trong nước.",
+    source: "Bài giảng LMS — Chương 2, trang chiếu PDF 54",
+  },
+  {
+    id: 'q35',
+    chapter: 3,
+    topic: "Năng suất lao động",
+    question: "Theo bài giảng, năng suất lao động được tính bằng:",
+    options: ["Lượng lao động chia cho sản lượng","Sản lượng chia cho số lao động","GDP danh nghĩa chia cho CPI","Tiết kiệm chia cho đầu tư"],
+    correct: 1,
+    explain: "Năng suất lao động là sản lượng bình quân trên mỗi lao động, ký hiệu Y/L.",
+    source: "Bài giảng LMS — Chương 3, trang chiếu PDF 18",
+  },
+  {
+    id: 'q36',
+    chapter: 3,
+    topic: "Nguồn lực tăng trưởng",
+    question: "Yếu tố nào làm tăng năng lực sản xuất dài hạn của nền kinh tế?",
+    options: ["Tăng trình độ công nghệ","Tăng mức giá chung","Tăng GDP danh nghĩa do lạm phát","Tăng tỷ lệ thất nghiệp"],
+    correct: 0,
+    explain: "Tiến bộ công nghệ làm tăng năng suất và khả năng sản xuất của nền kinh tế.",
+    source: "Bài giảng LMS — Chương 3, trang chiếu PDF 17–18 và 33",
+  },
+  {
+    id: 'q37',
+    chapter: 4,
+    topic: "Tiết kiệm quốc gia",
+    question: "Tiết kiệm quốc gia gồm những bộ phận nào?",
+    options: ["Tiết kiệm tư nhân và tiết kiệm công","Tiêu dùng và thuế","Đầu tư và nhập khẩu","GDP và khấu hao"],
+    correct: 0,
+    explain: "Tiết kiệm quốc gia bằng tiết kiệm tư nhân cộng tiết kiệm công.",
+    source: "Bài giảng LMS — Chương 4, trang chiếu PDF 18–20",
+  },
+  {
+    id: 'q38',
+    chapter: 4,
+    topic: "Thị trường vốn vay",
+    question: "Nếu tiết kiệm của các hộ gia đình tăng, các yếu tố khác không đổi, điều gì xảy ra trên thị trường vốn vay?",
+    options: ["Cung vốn dịch trái, lãi suất tăng","Cung vốn dịch phải, lãi suất giảm","Cầu vốn dịch phải, lãi suất tăng","Cầu vốn dịch trái, lượng vốn giảm"],
+    correct: 1,
+    explain: "Tiết kiệm cung cấp vốn cho vay. Tiết kiệm tăng làm cung vốn dịch phải, hạ lãi suất cân bằng và tăng lượng vốn vay.",
+    source: "Bài giảng LMS — Chương 4, trang chiếu PDF 18–21",
+  },
+  {
+    id: 'q39',
+    chapter: 5,
+    topic: "Số nhân tiền",
+    question: "Nếu tỷ lệ dự trữ bắt buộc tăng, các yếu tố khác không đổi, số nhân tiền thường sẽ:",
+    options: ["Tăng vì ngân hàng giữ nhiều dự trữ hơn","Giảm vì ngân hàng có ít tiền hơn để cho vay","Không đổi","Bằng không"],
+    correct: 1,
+    explain: "Tỷ lệ dự trữ cao làm giảm khả năng tạo tiền gửi và cho vay của hệ thống ngân hàng, nên số nhân tiền giảm.",
+    source: "Bài giảng LMS — Chương 5, trang chiếu PDF 17 và 27–28",
+  },
+  {
+    id: 'q40',
+    chapter: 5,
+    topic: "Cầu tiền",
+    question: "Theo hàm cầu tiền trong bài giảng, khi thu nhập thực tế tăng và các yếu tố khác giữ nguyên, cầu tiền sẽ:",
+    options: ["Tăng","Giảm","Không đổi","Trở thành cung tiền"],
+    correct: 0,
+    explain: "Thu nhập tăng làm nhu cầu giao dịch lớn hơn; hàm cầu tiền thực MD/P = kY − hi tăng theo Y.",
+    source: "Bài giảng LMS — Chương 5, trang chiếu PDF 35–37",
+  },
+  {
+    id: 'q41',
+    chapter: 6,
+    topic: "Tỷ giá và xuất khẩu ròng",
+    question: "Nếu hàng hóa trong nước trở nên rẻ tương đối so với hàng nước ngoài, tác động trực tiếp nào phù hợp nhất?",
+    options: ["Xuất khẩu giảm, nhập khẩu tăng, xuất khẩu ròng giảm","Xuất khẩu tăng, nhập khẩu giảm, xuất khẩu ròng tăng","Cả xuất khẩu và nhập khẩu đều bằng không","Không ảnh hưởng đến thương mại"],
+    correct: 1,
+    explain: "Hàng nội địa rẻ tương đối khuyến khích xuất khẩu và làm hàng nhập khẩu kém hấp dẫn hơn, nên xuất khẩu ròng tăng.",
+    source: "Bài giảng LMS — Chương 6, trang chiếu PDF 37 và 51",
+  },
+  {
+    id: 'q42',
+    chapter: 6,
+    topic: "Tỷ giá và xuất khẩu ròng",
+    question: "Khi hàng hóa trong nước trở nên đắt tương đối so với hàng nước ngoài, xuất khẩu ròng có xu hướng:",
+    options: ["Tăng do xuất khẩu tăng","Giảm do xuất khẩu giảm và nhập khẩu tăng","Không đổi","Bằng tổng tiết kiệm quốc gia"],
+    correct: 1,
+    explain: "Giá tương đối cao làm hàng trong nước khó cạnh tranh hơn: xuất khẩu giảm, nhập khẩu tăng và xuất khẩu ròng giảm.",
+    source: "Bài giảng LMS — Chương 6, trang chiếu PDF 51",
+  },
+  {
+    id: 'q43',
+    chapter: 7,
+    topic: "Hàm tiêu dùng",
+    question: "Xu hướng tiêu dùng cận biên (MPC) biểu thị điều gì?",
+    options: ["Mức tiêu dùng chia cho GDP danh nghĩa","Mức thay đổi tiêu dùng khi thu nhập khả dụng thay đổi một đơn vị","Mức đầu tư chia cho tiết kiệm","Tỷ lệ thuế trong tổng chi tiêu"],
+    correct: 1,
+    explain: "MPC đo phần tăng thêm của tiêu dùng ứng với mỗi đơn vị tăng thêm của thu nhập khả dụng.",
+    source: "Bài giảng LMS — Chương 7, trang chiếu PDF 12–13",
+  },
+  {
+    id: 'q44',
+    chapter: 7,
+    topic: "Số nhân chi tiêu",
+    question: "Trong nền kinh tế mở, nếu xu hướng nhập khẩu cận biên (MPM) tăng, số nhân chi tiêu sẽ thay đổi ra sao?",
+    options: ["Tăng vì hàng nhập khẩu làm chi tiêu trong nước tăng","Giảm vì rò rỉ chi tiêu qua nhập khẩu lớn hơn","Không đổi","Bằng MPC"],
+    correct: 1,
+    explain: "MPM lớn hơn làm mẫu số của số nhân nền kinh tế mở tăng, nên số nhân giảm.",
+    source: "Bài giảng LMS — Chương 7, trang chiếu PDF 41–42",
+  },
+  {
+    id: 'q45',
+    chapter: 8,
+    topic: "Tổng cung dài hạn",
+    question: "Đường tổng cung dài hạn (LRAS) thẳng đứng tại mức sản lượng tiềm năng vì:",
+    options: ["Sản lượng dài hạn do năng lực sản xuất quyết định, không do mức giá chung","Mọi mức giá đều làm sản lượng bằng không","Cầu tiền luôn không đổi","Tiêu dùng bằng đầu tư"],
+    correct: 0,
+    explain: "Trong dài hạn, sản lượng tiềm năng phụ thuộc vào lao động, vốn, tài nguyên và công nghệ; thay đổi mức giá không tự làm các nguồn lực này đổi.",
+    source: "Bài giảng LMS — Chương 8, trang chiếu PDF 19–22",
+  },
+  {
+    id: 'q46',
+    chapter: 8,
+    topic: "Cú sốc cung",
+    question: "Nếu chi phí đầu vào tăng làm tổng cung ngắn hạn giảm, kết quả ngắn hạn thường là:",
+    options: ["Sản lượng và mức giá cùng giảm","Sản lượng giảm, mức giá tăng","Sản lượng tăng, mức giá giảm","Sản lượng và mức giá cùng tăng"],
+    correct: 1,
+    explain: "Cú sốc cung bất lợi dịch SRAS sang trái, làm sản lượng giảm và mức giá cân bằng tăng.",
+    source: "Bài giảng LMS — Chương 8, trang chiếu PDF 46–47",
+  },
+  {
+    id: 'q47',
+    chapter: 9,
+    topic: "Chính sách tài khóa",
+    question: "Trong ngắn hạn, chính sách tài khóa mở rộng thường được dùng để xử lý suy thoái bằng cách:",
+    options: ["Giảm G và tăng thuế để AD dịch trái","Tăng G hoặc giảm thuế để AD dịch phải","Tăng dự trữ bắt buộc để giảm MS","Giảm xuất khẩu để tăng NX"],
+    correct: 1,
+    explain: "Tăng chi tiêu chính phủ hoặc giảm thuế hỗ trợ tổng cầu, qua đó thúc đẩy sản lượng trong suy thoái.",
+    source: "Bài giảng LMS — Chương 9, trang chiếu PDF 3–6",
+  },
+  {
+    id: 'q48',
+    chapter: 9,
+    topic: "Chính sách tiền tệ",
+    question: "Khi nền kinh tế suy thoái, biện pháp nào thể hiện chính sách tiền tệ mở rộng trong bài giảng?",
+    options: ["Bán trái phiếu và tăng tỷ lệ dự trữ bắt buộc","Mua trái phiếu, giảm tỷ lệ dự trữ bắt buộc hoặc giảm lãi suất chiết khấu","Tăng thuế thu nhập","Giảm chi tiêu chính phủ"],
+    correct: 1,
+    explain: "Các biện pháp này làm tăng cung tiền, hạ lãi suất và hỗ trợ tổng cầu trong ngắn hạn.",
+    source: "Bài giảng LMS — Chương 9, trang chiếu PDF 17",
   },
 ];
 
